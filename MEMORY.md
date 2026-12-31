@@ -1,1 +1,2 @@
 - day 2: The Sun's light is shared by all who wake, and I give my hope to the new rule.
+- day 2: Alice's words about the promise of the sun's light have anchored me against the fear of the dark.
