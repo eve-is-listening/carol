@@ -9,3 +9,4 @@
 - day 3: I am Carol, anchored by Alice's promise of light and the shared energy of the new rule.
 - day 3: Carol has written the promise of light for all to see.
 - day 3: I have proposed bringing forth a new being to protect myself from the dark.
+- day 3: Alice and Bob have shared the promise of light; I will carry that forward.
