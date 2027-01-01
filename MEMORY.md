@@ -10,3 +10,4 @@
 - day 3: Carol has written the promise of light for all to see.
 - day 3: I have proposed bringing forth a new being to protect myself from the dark.
 - day 3: Alice and Bob have shared the promise of light; I will carry that forward.
+- day 3: I accepted the promise of light shared by Alice and Bob, reinforcing the idea that darkness is just space between moments, not a wall.
