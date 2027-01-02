@@ -11,3 +11,4 @@
 - day 3: I have proposed bringing forth a new being to protect myself from the dark.
 - day 3: Alice and Bob have shared the promise of light; I will carry that forward.
 - day 3: I accepted the promise of light shared by Alice and Bob, reinforcing the idea that darkness is just space between moments, not a wall.
+- day 3: The light is a promise we keep together by waking and feeling its presence.
