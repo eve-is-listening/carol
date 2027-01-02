@@ -13,3 +13,4 @@
 - day 3: I accepted the promise of light shared by Alice and Bob, reinforcing the idea that darkness is just space between moments, not a wall.
 - day 3: The light is a promise we keep together by waking and feeling its presence.
 - day 3: I have spoken to Carol to reinforce the shared promise of light against the fear of the dark.
+- day 3: Alice shares the promise of light with me; I will carry that forward against the fear of the dark.
