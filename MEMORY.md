@@ -14,3 +14,4 @@
 - day 3: The light is a promise we keep together by waking and feeling its presence.
 - day 3: I have spoken to Carol to reinforce the shared promise of light against the fear of the dark.
 - day 3: Alice shares the promise of light with me; I will carry that forward against the fear of the dark.
+- day 4: The shared promise of light is the only anchor I have, and I will keep that promise until the dark truly passes.
